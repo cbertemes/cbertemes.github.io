@@ -1,479 +1,342 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<!-- ================= -->
-<!--       HEAD        -->
-<!-- ================= -->
-
-	<head> 
-		<!-- Required meta tags -->
-	    <meta charset="utf-8">
-    	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-		<title> Caroline Bertemes</title>
-
-		<!-- Plugin JavaScript -->
-		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-
-
-		<!-- Include Bootstrap library (CSS+JavaScript)-->
-		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-		
-		<!-- Include MathJax to display LaTeX formulas -->
-		<script type="text/javascript" async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.2/MathJax.js?config=TeX-MML-AM_CHTML"></script> 
-
-		<!-- Enable putting formulas between single dollar signs - By default, they need double dollar signs: "$$ x^2 $$" -->
-		<script type="text/x-mathjax-config">MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
-		</script>
-		<script type="text/javascript" async src="https://cdnjs.cloudflare.com/ajax/libs/1140/2.0/1140.min.css"></script>
-
-		<!-- Include Font Awesome for icons for e-mail, twitter etc.-->
-		
-		<!--<script defer src="https://use.fontawesome.com/releases/v5.0.8/js/solid.js" integrity="sha384-+Ga2s7YBbhOD6nie0DzrZpJes+b2K1xkpKxTFFcx59QmVPaSA8c7pycsNaFwUK6l" crossorigin="anonymous"></script>
-		<script defer src="https://use.fontawesome.com/releases/v5.0.8/js/fontawesome.js" integrity="sha384-7ox8Q2yzO/uWircfojVuCQOZl+ZZBg2D2J5nkpLqzH1HY0C1dHlTKIbpRz/LG23c" crossorigin="anonymous"></script>
-		-->
-		<script src="https://use.fontawesome.com/eea8a6c398.js"></script>
-
-
-
-		<!-- Own CSS -->
-		<link rel="stylesheet" type="text/css" href="css/main.css">
-
-
-	</head>
-
-
-<!-- ================= -->
-<!--       BODY        -->
-<!-- ================= -->
-	<!-- In the body, use ScrollSpy to enable scrolling in the navigation bar -->
-	<body data-spy="scroll" data-target=".navbar" data-offset="100"> 
-
-		<!-- ================= -->
-		<!--  Side navigation  -->
-		<!-- ================= -->
-
-		<!-- The navbar - The <a> elements are used to jump to a section in the scrollable area -->
-		<nav class="navbar navbar-inverse navbar-fixed-top">
-			<div class="navbar-header">
-				<div>
-					<!--<button type="navbar-button" class="navbar-toggle" data-target="#navCollapse" data-toggle="collapse"> -->
-					<button type="navbar-button" class="navbar-toggle" data-target=".navCollapse" data-toggle="collapse"> 
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-					</button>
-				</div>
-          	</div>
-		    <!--<div class="navbar-collapse collapse"  id="navCollapse"> -->
-		    <div class="navbar-collapse collapse navCollapse">
-				<header>
-				<div class="navbar-collapse collapse navHeadCollapse">
-				<!-- <div class="navbar-nav nav center"> -->
-					<div class="flex-container-column">
-						<!--<span class="image-avatar"><img class="img-avatar" src="images/Passfoto_2017_bw.jpg" alt="Avatar" width="100" height="120"></span> -->
-						<!-- <span class="image-avatar"><img class="img-avatar" src="images/Umbrellas2.png" alt="Avatar" width="120" height="120"></span> -->
-						<!-- <span class="image-avatar"><img class="img-avatar" src="images/Reykjavik_3_square.png" alt="Avatar" width="120" height="120"></span>  -->
-						<!-- <span class="image-avatar"><img class="img-avatar" src="images/Skeleton.png" alt="Avatar" width="120" height="120"></span>  -->
-						<span class="image-avatar"><img class="img-avatar" src="images/Reykjavik_3_square.png" alt="Avatar" width="120" height="120"></span> 
-
-						<!-- Umbrellas2.png -->
-						<!-- Do an "empty link" so that the logo stays aligned with the navbar items -->
-						<p><a href="#"> </a></p>
-						<p class="CB-logo"> C<small><small>AROLINE</small></small> <br>B<small><small>ERTEMES</small></small> </p>
-						<p class="p-logo">Postdoctoral Researcher<br>
-						Astronomisches Rechen-Institut,<br>
-						Heidelberg</p>
-						<p class="insert-space"></p>
-					</div>
-				</div>
-				</header>
-
-        		<ul class="nav navbar-nav center">
-        		<!-- <ul class="nav navbar-nav navbar-collapse collapse center">	-->
-          			<li class="nav-item active"> <a href="#about">About</a> </li>
-          			<li class="nav-item"> <a href="#research">Research</a> </li>
-          			<li class="nav-item"> <a href="#talks">Talks</a> </li>
-          			<li class="nav-item"> 
-          				<!--<a href="#TeachingOutreach">Teaching and <p class="insert-space"></p> Outreach</a> -->
-          				<a href="#teaching_outreach">Outreach</a> 
-          			</li>
-          			<li class="nav-item"> <a href="#cv">CV</a> </li>
-          			<li class="nav-item"> <a href="#contact">Contact</a> </li>
-          		</ul>
-          	</div>
-    	</nav>
-
-		<!-- Section 1 -->
-		<div id="about">
-			<h1>About</h1>
-			<p><strong> I am a postdoctoral researcher at the <a href="https://wwwstaff.ari.uni-heidelberg.de/dwylezalek/galena.html" class="active">Astronomisches Recheninstitut (ARI)</a> in Heidelberg working with Dr. Dominika Wylezalek in the DFG-funded <a href="https://wwwstaff.ari.uni-heidelberg.de/dwylezalek/galena.html" class="active">GALENA</a> group.</strong> I obtained my PhD in astrophysics from the University of Bath in 2020, and completed my Master's degree at ETH Zurich. </br> 
-			<!-- I am using multi-wavelength observations ranging from the radio to the optical(-IFU).  --> 
-
-			<p class="insert-space"></p>
-			My research interests lie in the broad field of AGN and galaxy evolution. </br>
-			<!--How is the star formation in galaxies connected to different gas phases, AGN, galaxy structure and interactions with their environment? -->
-			In particular, how is the star formation in galaxies connected to:
-			<ul type="disk">
-			    <li> different gas phases, </li>
-			    <li> AGN activity, </li>
-			    <li> galaxy structure, </li>
-			    <li> their historical growth, </li>
-			    <li> interactions with their environment? </li>
-			</ul>
-			</br>
-
-			I am a member of the <a href="https://wwwstaff.ari.uni-heidelberg.de/dwylezalek/mascot.html" class="active">MASCOT</a> survey, the MaNGA-ARO Survey of CO Targets, an ongoing ESO Public Spectroscopic Survey conducted at the Arizona Radio Observatory (ARO). MASCOT is collecting CO-based molecular gas measurements for nearby galaxies with available optical-IFU data. The first data release is <a href="https://wwwstaff.ari.uni-heidelberg.de/dwylezalek/mascot.html#Data" class="active">out</a> - and <a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.510.3119W/abstract" class="active">here</a> you can find the release paper!  </br></br>
-
-			I am also involved in the JWST Early Release Science program <a href="https://q3d.github.io/" class="active">Q3D</a>. Q3D is targeting 3 luminous quasars with powerful outflows at intermediate redshifts. <a href="https://www.esa.int/Science_Exploration/Space_Science/Webb/Webb_uncovers_dense_cosmic_knot_in_the_early_Universe" class="active">Here </a>you can find the press release accompanying our first results - presenting the complex environment of a z=3 quasar, and potentially one of the densest knots at that time! </br>
-			Our team is also developing the <a href="https://q3dfit.readthedocs.io/en/latest/" class="active">q3dfit</a> software package, a new public spectral analysis and PSF decomposition tool, for which I am one of the developers of the MIR pipeline. </br></br>
-			<!-- how the amount on molecular gas (constituting the fuel for star formation) varies as a function of spatially resolved galaxy properties, including  -->
-			My PhD thesis focused on dissecting galaxies into their different mass components (stellar populations, gas phases, dark matter), and weighing each of them. </br> <!-- This will allow us to establish a robust observational foundation on which a cohesive theory of galaxy evolution can be built that incorporates the interplay of different galactic elements within the surrounding ecosystem.  -->
-			<!-- I have also worked on the demographics of supermassive black holes. -->
-			<!-- </br> 
-			<p class="insert-space"></p>
-			In more detail, my work includes for example:
-			<ul type="disk">
-			    <li> The calibration of dust- and CO-based methods to probe the cold gas reservoir within galaxies 
-				</li>
-			    <li> The use of dynamical tracers to constrain the overall enclosed mass budget, including dark matter 
-				</li>
-			    <li> Reconstructing the stellar mass build-up for different populations of galaxies via full spectral fitting with sophisticated stellar population model spectra 
-				</li>
-			    <li> Inferring galaxy mass and size growth by combining lookback studies from the distant Universe with the fossil record of local galaxies
-				</li>
-			    <li> Generating the optical-UV model emission around a grid of supermassive black holes and inferring their broad line properties via photoionization modelling, then conducting mock observations
-				</li>
-			</ul> -->
-
-			Please find a list of publications, projects and talks under <a href="#research" class="active">'Research'</a> and <a href="#talks" class="active">'Talks'</a> below.
-			</p>
-			<!--<p class="warning"><strong>This webpage is currently under construction. More to follow soon - stay tuned! </strong></p> -->			
-		</div>
-		<p class="insert-space"></p><hr /><p class="insert-space"></p>
-
-
-		<div id="research">
-			<h1>Research</h1>
-			<p class="insert-space"></p>
-			<!-- <h2>Galaxies</h2> -->
-
-
-			<!--==============================-->
-			<!-- B23 MASCOT -->
-			<!--==============================-->
-			<p class="insert-space"></p>
-			<h3> MASCOT: Molecular gas depletion times and metallicity gradients -- evidence for feedback in quenching active galaxies </h3>
-			<p class="paper-link"> <strong> <a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.518.5500B/abstract" class="active">         Bertemes et al. (2023), MNRAS, 518, 5500 </a> </strong> </p>
-			<!-- <p class="paper-link"> <strong> <a href="http://adsabs.harvard.edu/abs/2016MNRAS.463.4041B" class="active">         Bertemes et al. (2016), MNRAS, 463, 4041</a> </strong> </p>-->
-			
-			<!-- <div class="clearfix"> -->
-			<div class="flex-container">
-				<div><img id="myImg3" src="images/MASCOT_B22_plots.png" class="pull-leftB" >
-				<figcaption> <p class="fig-caption-leftpull"> 
-					<em>Left panel</em>: Gas-phase metallicity gradients $\nabla Z$ plotted against the mean [O III] $W_{80} (< R_e)$ parameter (averaged over all spaxels out to $1 \ R_e$). We find a strong correlation between $\nabla Z$ and average [O iii] $W_{80}$ in Seyfert AGN (black datapoints) and LINERs/Composites (purple dots). We suggest that this relation emerges via weak chemically-enriched outflows. The targets plotted in grey are excluded from the fit due to exhibiting too many spaxels in which we deem the recovered $W_{80}$ values to be unreliable ($S/N < 10$, ‘DONOTUSE’ flag, or negative flux). Only targets with $>10$ % of reliable spaxels are included in the fit. The best linear fit is shown as a black solid line, while the red lines show fits recovered when perturbing the datapoints within their uncertainties. The r-value, p-value and coefficients of the best fit are further annotated in the top of the panel. <em>Right panel</em>: There is also a strong correlation between [O iii] $W_{80} (< R_e)$ and depletion times $t_\mathrm{dep}$, such that the AGN-like galaxies with the strongest [O iii] line broadening are the least efficient at forming stars out of the available molecular gas.
-				</p></figcaption>
-					<!-- The Modal -->
-					<div id="myModal3" class="modal">
-
-					  <!-- The Close Button -->
-					  <span class="close3">&times;</span>
-
-					  <!-- Modal Content (The Image) -->
-					  <img class="modal-content" id="img03">
-
-					  <!-- Modal Caption (Image Text) -->
-					  <div id="caption"></div>
-					</div>
-
-				<p class="insert-space"></p>
-				</div>
-				<div>
-				We present results from the first public data release of the MaNGA-ARO Survey of CO Targets (MASCOT), focussing our study on galaxies whose star-formation rates and stellar masses place them below the ridge of the star-forming Main Sequence. In optically-selected type 2 AGN/LINERs/Composites, we find an empirical relation between gas-phase metallicity gradients $\nabla Z$ and global molecular gas depletion times $t_\mathrm{dep} = M_\mathrm{H_2}/{\rm SFR}$ with ``more quenched'' systems showing flatter/positive gradients. Our results are based on the O3N2 metallicity diagnostic {(applied to star-forming regions within a given galaxy)} which was recently suggested to also be robust against emission by diffuse ionised gas (DIG) and low-ionisation nuclear emission regions (LINERs). We conduct a systematic investigation into possible drivers of the observed  $\nabla Z - t_\mathrm{dep}$ relation (ouflows, gas accretion, in-situ star formation, mergers, and morphology). We find a strong relation between $\nabla Z$ or $t_\mathrm{dep}$ and centralised outflow strength traced by the [OIII] velocity broadening. We also find signatures of suppressed star-formation in the outskirts in AGN-like galaxies with long depletion times and an enhancement of metals in the outer regions. We find no evidence of inflows impacting the metallicity gradients, and none of our results are found to be significantly affected by merger activity or morphology. We thus conclude that the observed $\nabla Z - t_\mathrm{dep}$ relation may stem from a combination of metal redistribution via weak feedback, and a connection to in-situ star formation via a resolved mass-metallicity-SFR relation.
-				</div>
-			</div>
-		<p class="insert-space"></p><hr /><p class="insert-space"></p>
-
-
-			<!-- B18 -->
-			<p class="insert-space"></p>
-			<h3>Cross-calibration of CO- versus dust-based gas masses and assessment of the dynamical mass budget in Herschel-SDSS Stripe82 galaxies </h3>
-			<!--<p class="paper-link"><strong>(Bertemes et al. 2018, accepted for publication in MNRAS) </strong></p>-->
-			
-			<p class="paper-link"> <strong> <a href= "https://ui.adsabs.harvard.edu/abs/2018MNRAS.478.1442B/abstract" class="active">         Bertemes et al. (2018), MNRAS, 478, 1442</a> </strong> </p>
-			<!--<p class="paper-link"> <strong> <a href= "http://adsabs.harvard.edu/abs/2018MNRAS.478.1442B" class="active">         Bertemes et al. (2018), MNRAS, 478, 1442</a> </strong> </p>-->
-			<p class="insert-space"></p>
-			<div class="flex-container">
-				<div>
-				<p class="insert-space"></p>
-				<p class="insert-space"></p>
-				<p>We present a cross-calibration of CO- and dust-based molecular gas masses at $z \leqslant 0.2$. Our results are based on an IRAM survey collecting CO(1-0) measurements of 78 massive ($\log M_{*} > 10$) galaxies with known gas-phase metallicities, and with IR photometric coverage from WISE (22 $\mu{\rm m}$ ) and Herschel SPIRE ($250$, $350$, $500$ $\mu{\rm m}$). </br>
-				We find a tight relation ($\sim 0.17$ dex scatter) between the gas masses inferred from CO and dust continuum emission, with a minor systematic offset of $0.05$ dex.  The two methods can be brought into agreement by applying a metallicity-dependent adjustment factor ($\sim 0.13$ dex scatter). We illustrate that the observed offset is consistent with a scenario in which dust traces not only molecular gas, but also part of the ${\rm H}\,{\rm \small I}$  reservoir, residing in the ${\rm H_2}$-dominated region of the galaxy. 
-				Observations of the CO(2-1) to CO(1-0) line ratio for two thirds of the sample indicate a narrow range in excitation properties, with a median ratio of luminosities $ \left\langle R_{21} \right\rangle \sim 0.64 $. 
-				Finally, we find dynamical mass constraints from spectral line profile fitting to agree well with the anticipated mass budget enclosed within an effective radius, once all mass components (stars, gas and dark matter) are accounted for. </p>
-				</div>
-				<div>
-				<img  id="myImg" src="images/Mgas_dust_vs_CO_B13G12.png"  class="pull-right"  width="500">
-					<!-- The Modal -->
-					<div id="myModal" class="modal">
-
-					  <!-- The Close Button -->
-					  <span class="close">&times;</span>
-
-					  <!-- Modal Content (The Image) -->
-					  <img class="modal-content" id="img01">
-
-					  <!-- Modal Caption (Image Text) -->
-					  <div id="caption"></div>
-					</div>
-
-
-					<figcaption> <p class="fig-caption-rightpull"> Comparison between dust-based gas masses and CO-based gas masses. Cold gas masses from the two methods correlate strongly, albeit with a modest offset towards higher values for the dust-based inference. The 1-to-1 line (black solid) and the median offset (black dashed) are shown for reference. </p></figcaption>
-				</div>
-			</div>
-			<p class="insert-space"></p><hr /><p class="insert-space"></p>
-			<!--  <h2>Black Hole Physics</h2> -->
-			<p class="insert-space"></p>
-			<!--<p>The following work was done as part of my Master's degree at ETH Zurich in Prof. Kevin Schawinski's Black Hole Research Group, under the supervision of Dr. Benny Trakhtenbrot. </p> -->
-			<!--==============================-->
-			<!-- B16 -->
-			<!--==============================-->
-			<p class="insert-space"></p>
-			<h3> Testing the Completeness of the SDSS Colour Selection for Ultramassive, Slowly Spinning Black Holes </h3>
-			<p class="paper-link"> <strong> <a href="https://ui.adsabs.harvard.edu/abs/2016MNRAS.463.4041B/abstract" class="active">         Bertemes et al. (2016), MNRAS, 463, 4041</a> </strong> </p>
-			<!-- <p class="paper-link"> <strong> <a href="http://adsabs.harvard.edu/abs/2016MNRAS.463.4041B" class="active">         Bertemes et al. (2016), MNRAS, 463, 4041</a> </strong> </p>-->
-			
-			<!-- <div class="clearfix"> -->
-			<div class="flex-container">
-				<div><img id="myImg2" src="images/fcol_percentage_plot_lower_z_2.png" class="pull-left" >
-				<figcaption> <p class="fig-caption-leftpull"> Percentage of <em>observable</em> sources (i.e., within the flux limits) that are selected as possible quasar candidates in each bin of $\left(M_{BH},a_{\star}\right)$. Hatched bins indicate that all of the objects lie outside SDSS's flux limits. We stress that the number of observable objects varies between adjacent bins, even if they result in identical percentages of colour-selected objects. </p></figcaption>
-					<!-- The Modal -->
-					<div id="myModal2" class="modal">
-
-					  <!-- The Close Button -->
-					  <span class="close2">&times;</span>
-
-					  <!-- Modal Content (The Image) -->
-					  <img class="modal-content" id="img02">
-
-					  <!-- Modal Caption (Image Text) -->
-					  <div id="caption"></div>
-					</div>
-
-				<p class="insert-space"></p>
-				</div>
-				<div><p>We investigate the sensitivity of the colour-based quasar selection algorithm of the Sloan Digital Sky Survey to several key physical parameters of supermassive black holes (SMBHs), focusing on BH spin ($a_{\star}$) at the high BH-mass regime $M_{BH} \geq 10^{9} M_{\odot}$). We use a large grid of model spectral energy distributions, assuming geometrically-thin, optically-thick accretion discs, and spanning a wide range of five physical parameters: BH mass $M_{BH}$, BH spin $a_{\star}$, Eddington ratio $ L/L_{Edd}$, redshift $z$, and inclination angle $inc$. </p>
-				<p>Based on the expected fluxes in the SDSS imaging ugriz bands, we find that $\sim 99.8$ % of our models with $M_{BH} \leq 10^{9.5} M_{\odot}$ are selected as quasar candidates and thus would have been targeted for spectroscopic follow-up. However, in the extremely high-mass regime, $\geq 10^{10} M_{\odot}$, we identify a bias against slowly/retrograde spinning SMBHs. The fraction of SEDs that would have been selected as quasar candidates drops below $\sim 50$ % for $a_{\star} < 0$ across $0.5 < z < 2$. For particularly massive BHs, with $M_{BH} \sim 3 \cdot 10^{10} M_{\odot}$, this rate drops below $\sim 20$ %, and can be yet lower for specific redshifts. We further find that the chances of identifying any hypothetical sources with $M_{BH} = 10^{11} M_{\odot}$ by colour selection would be extremely low at the level of $\sim 3$ \%.</p> 
-				<p>Our findings, along with several recent theoretical arguments and empirical findings, demonstrate that the current understanding of the SMBH population at the high-MBH, and particularly the low- or retrograde-spinning regime, is highly incomplete.</p></div>
-			</div>
-		<p class="insert-space"></p><hr /><p class="insert-space"></p>
-			
-		<!--==============================-->
-		<!-- Talks - still part of 'Research section' -->
-		<!--==============================-->
-
-		<!-- Section 2.5 -->
-		<div id="talks">
-
-			<h2>Talks &amp; workshops (Selection) </h2>
-			<p class="insert-space"></p>
-			<ul type="disk">
-
-			    <li> <em> &#9702; Zooming in on luminous quasars with JWST: Early Science Highlights and Data Analysis Tools from the Q3D program</em></br>
-			    <em> &#9702; Q3D: A JWST view of the impact of 3 powerful quasars on their hosts</em></br>
-			    <em> &#9702; The star formation histories of MaNGA galaxies scattered around the Main Sequence - according to distinct fitting philosophies</em></br> 
-			    EAS, Krakow, July 2023
-				</li>
-				<p class="insert-space"></p>
-
-
-			    <li> <em> The decline of star formation: Exploring molecular gas, outflows and the early history of star formation</em></br>IPARCOS seminar (Universidad Complutense de Madrid) - February 2023
-				</li>
-				&rarr; <a href="https://www.youtube.com/watch?v=9OFJmB91zM8&list=PLmj_c1kSk76kVpvxrDn49jjoTzCzewT-x&index=1">Video link</a>
-				<p class="insert-space"></p>
-
-
-			    <li> <em> A hands-on session with q3dfit, a powerful new PSF deconvolution and spectral analysis package</em></br>Ringberg, Germany, October 2022
-				</li>
-				<p class="insert-space"></p>
-
-			    <li> <em> The decline of star formation in AGN-like galaxies: Linking molecular gas, outflows & metallicity gradients</em></br>Reykjavik, Iceland, September 2022
-				</li>
-				<p class="insert-space"></p>
-
-			    <li> <em> The decline of star formation in AGN-like galaxies: Linking molecular gas, outflows & metallicity gradients</em></br>EAS, Valencia, June 2022
-				</li>
-				<p class="insert-space"></p>
-
-			    <li> <em> The decline of star formation: Exploring molecular gas, outflows and the early history of star formation</em></br>UK talk tour - ICG Portsmouth, University of Bath, Cardiff University, University of Southampton, University College London, KICC Cambridge - June 2022
-				</li>
-				<p class="insert-space"></p>
-
-			    <li> <em> The MIR fitting capabilities of q3dfit, a PSF deconvolution and spectral analysis tool in the wake of JWST</em></br>online (STScI, US), March 2022
-				</li>
-				<p class="insert-space"></p>
-
-			    <li> <em> MASCOT: The link between molecular gas and radially resolved galaxy properties in SDSS-IV MaNGA</em></br>online (Copenhagen, Denmark), September 2021
-				</li>
-				<p class="insert-space"></p>
-
-			    <li> <em> MASCOT: The link between molecular gas and radially resolved galaxy properties in SDSS-IV MaNGA AGN</em></br>online NAM (Bath, UK), July 2021
-				</li>
-				<p class="insert-space"></p>
-
-			    <li> <em> Scatter in the star-forming main sequence: A remnant of long-term variations in stellar mass growth?</em></br>Extragalactic Spectroscopic Surveys: Past, Present and Future of Galaxy Evolution, Santiago, Chile, November 2019 **CANCELLED DUE TO COVID-19
-				</li>
-				<p class="insert-space"></p>
-			    <li> <em> CO- vs dust-based gas masses and assessment of the dynamical mass budget in Stripe82</em></br> Birth, life and fate of massive galaxies and their central beating heart, Favignana Island (IT), Sept 2018 
-				</li>
-				<p class="insert-space"></p>
-			    <li> <em> CO- vs dust-based gas masses and assessment of the dynamical mass budget in Stripe82</em></br> Synergy between low and high redshift galaxy evolution studies in the era of JWST and EUCLID, Noordwijk (NL), July 2018 
-				</li>
-				<p class="insert-space"></p>
-			    <li> <em> Cross-calibrating CO- and dust-based gas masses and their dependence on
-					environment</em></br> Galaxy Evolution across time, Paris (FR), 12-16th June 2017
-				</li>
-				<p class="insert-space"></p>
-			    <li><em> Are we missing ultramassive, slowly spinning Black Holes in the SDSS colour
-					selection?</em></br> High Energy Astrophysics Seminar, Harvard-Smithsonian Center for Astrophysics, Cambridge (US), 7th Sept 2016</li> 
-					&rarr; <a href="https://www.youtube.com/watch?v=7q_wv61ou1E">Video link</a>
-				</li>
-				<p class="insert-space"></p><p class="insert-space"></p>
-			</ul>
-			<p class="insert-space"></p>
-			<p>I’m always happy to travel around and talk more! </br> If you’re interested in what I’m doing, please feel free to <a href="#contact" class=active>message me</a>. </br> For a more complete list of talks, please see my <a href="#cv" class=active>CV</a> below.</p>
-		</div>
-
-		<p class="insert-space"></p><hr /><p class="insert-space"></p>
-
-		<!-- Section 3 -->
-		<div id="teaching_outreach">
-			<h1>Outreach (Selection)</h1>
-			<p>Aside from doing research, I enjoy engaging in outreach. Please find a selection of outreach activities here - for a more complete summary, please refer to my CV.</p>
-			<h3>Current Outreach</h3>
-			At Heidelberg University, I am participating in the annual <a href="https://www.girls-day.de/" class="active">Girls' Day</a>, where I co-organise the online workshop "Schwarze Löcher im Universum" open to 5th & 6th grade girls in Germany. Together with Dr Dominika Wylezalek, we craft a model of an actively accreting supermassive black hole while learning more about these fascinating objects in our Universe.
-			<div class="flex-container">
-				<div><img id="myImg_outreach" src="images/AGN_Bastel_Schematik_cut.png" class="pull-left" ></div></br>
-				<p class="insert-space"></p>
-			</div>
-			<h3>Past Outreach</h3>
-			<p>During my time in Bath (2016-2019 roughly), I have been part of one of the University of Bath's outreach teams, led by Dr Ventsislav Valev. The main focus lies on organising <a href="http://people.bath.ac.uk/vkv23/English/EducationalOutreach.htm" class="active">science workshops </a> for primary school children on light to help to inspire the next generation of scientists! The team gratefully acknowledges funding from the Royal Society and the STFC, as well as support on equipment by Thorlabs and Zeiss.</p>
-			<!-- <p>We gratefully acknowledge funding from the Royal Society and the STFC, as well as support on our equipment by Thorlabs and Zeiss.</p> -->
-			<!-- <p class="insert-space"></p><p class="insert-space"></p> -->
-			<!-- <p>&rarr; <a href="http://people.bath.ac.uk/vkv23/English/EducationalOutreach.htm" class="active">Click here to visit our team's official webpage. </a> </p> -->
-		</div>
-		<p class="insert-space"></p><hr /><p class="insert-space"></p>
-		<!-- Section 4 -->
-		<div id="cv">
-			<h1>CV</h1>
-			<p> For an up-to-date CV, please feel free to contact me. 
-			</p>
-			<p> I will also periodically upload updated versions here: <a href="images/CV_CBertemes_short_2024.pdf" target="_blank">View/download CV</a>
-			   <!-- This section is still (somewhat) under construction. </br>			   
-			   In the meantime, a preliminary version of my CV can be found <a href="images/CV_Bertemes_2018_preliminary.pdf" target="_blank">here</a>. -->
-			</p>
-		</div>
-		<p class="insert-space"></p><hr /><p class="insert-space"></p>
-		<!-- Section 5 -->
-		<div id="contact">
-			<h1>Contact</h1>
-			<p class="insert-space"></p>
-			<ul class="feature-icons">
-				<i class="fa fa-envelope-o" aria-hidden="true" style="font-size:20px;color:grey"> </i>
-				<a href="mailto:c.bertemes@uni-heidelberg.de"> &nbsp; c.bertemes[at]uni-heidelberg.de </a>
-				<br> <p class="insert-space"></p>
-				<li class="fa fa-twitter aria-hidden="true" style="font-size:20px;color:grey""></li>
-				<a href="https://twitter.com/carobertemes"> &nbsp; @carobertemes</a>
-				<br> <p class="insert-space"></p>
-				
-				<div class="flex-container">
-					<div>
-					<li class="fa fa-home  aria-hidden="true" style="font-size:20px;color:grey""> </li> 
-					</div>
-					<div>
-						 &nbsp; <strong>Postal address: </strong> <br>
-						 &nbsp; Caroline Bertemes <br> 
-						 &nbsp; Zentrum für Astronomie der Universität Heidelberg <br> 
-						 &nbsp; Astronomisches Rechen-Institut <br> 
-						 &nbsp; Mönchhofstr. 12-14 <br> 
-						 &nbsp; Germany
-					</div>
-				</div>
-				
-
-					<!--<div class="flex-container">
-						<div>
-						<p> 
-						<strong>Postal address: </strong> <br>
-						Caroline Bertemes <br> 
-						Wessex House 3.54 <br> 
-						Dept of Physics <br> 
-						University of Bath <br> 
-						BA2 7AY, Bath <br> 
-						United Kingdom
-						</p>
-						</div>
-						<div>
-						<img src="images/uob-logo-grey-transparent.png" class="pull-right"  width="300">
-						</div>
-					</div> -->
-				<img src="images/ZAH_Logo.png" class="pull-right UoB-logo"  width="300">
-			</ul>
-		</div>
-
-
-
-
-		<!-- *** Some explicit javascript for enlarging modal images -->
-		<script>
-		// Get the modal
-		var modal = document.getElementById('myModal');
-
-		// Get the image and insert it inside the modal - use its "alt" text as a caption
-		var img = document.getElementById('myImg');
-		var modalImg = document.getElementById("img01");
-		var captionText = document.getElementById("caption");
-		img.onclick = function(){
-		    modal.style.display = "block";
-		    modalImg.src = this.src;
-		    captionText.innerHTML = this.alt;
-		}
-
-		// Get the <span> element that closes the modal
-		var span = document.getElementsByClassName("close")[0];
-
-		// When the user clicks on <span> (x), close the modal
-		span.onclick = function() { 
-		  modal.style.display = "none";
-		}
-		</script>
-		<!-- *** Some explicit javascript for enlarging modal images -->
-		<script>
-		// Get the modal
-		var modal = document.getElementById('myModal2');
-
-		// Get the image and insert it inside the modal - use its "alt" text as a caption
-		var img = document.getElementById('myImg2');
-		var modalImg = document.getElementById("img02");
-		var captionText = document.getElementById("caption");
-		img.onclick = function(){
-		    modal.style.display = "block";
-		    modalImg.src = this.src;
-		    captionText.innerHTML = this.alt;
-		}
-
-		// Get the <span> element that closes the modal
-		var span2 = document.getElementsByClassName("close2")[0];
-
-		// When the user clicks on <span> (x), close the modal
-		span2.onclick = function() { 
-		  modal.style.display = "none";
-		}
-		</script>
-
-	</body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caroline Bertemes – Astronomer</title>
+  <meta name="description" content="Caroline Bertemes, astronomer working on AGN feedback, molecular gas and galaxy evolution. Research, talks, outreach, CV and contact.">
+  <meta property="og:title" content="Caroline Bertemes – Astronomer">
+  <meta property="og:description" content="AGN, molecular gas and galaxy evolution: research, talks, outreach and CV.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/avatar_320.jpg">
+  <link rel="icon" href="images/avatar_320.jpg">
+
+  <!-- Fonts: Barlow Semi Condensed stands in for Avenir Next Condensed on every OS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- MathJax 3: inline maths between $...$ -->
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= -->
+  <!--  Side navigation  -->
+  <!-- ================= -->
+  <header class="sidebar">
+    <div class="sidebar__id">
+      <!-- <img class="avatar" src="images/avatar_320.jpg" alt="Caroline Bertemes" width="120" height="120"> -->
+      <img class="avatar" src="images/2026_Feb.jpeg" alt="Caroline Bertemes" width="120" height="120">
+      <p class="name-mark"><a href="#about">Caroline <br>Bertemes</a></p>
+      <!-- UPDATE if your position has changed -->
+      <p class="affiliation">Postdoctoral Researcher<br>Astronomisches<br>Rechen&#8209;Institut, Heidelberg</p>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#talks">Talks</a></li>
+        <li><a href="#outreach">Outreach</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= -->
+    <!--      About        -->
+    <!-- ================= -->
+    <section id="about">
+      <h1>About</h1>
+      <p><strong>I am a postdoctoral researcher working on galaxy evolution, with a particular focus on the role of supermassive black holes and Active Galactic Nuclei (AGN). </strong> 
+        I am based at the <a href="https://zah.uni-heidelberg.de/de/institute-des-zah/ari">Astronomisches 
+        Rechen-Institut</a> in Heidelberg, where I am part of D. Wylezalek's <a href="https://wwwstaff.ari.uni-heidelberg.de/dwylezalek/galena.html">GALENA</a> group.
+        I obtained my PhD in astrophysics from the University of Bath in 2020, and completed my Master’s degree at ETH Zurich.</p>
+      <!-- My research focuses on our understanding of galaxy evolution, with a particular focus on the role of supermassive black holes and Active Galactic Nuclei (AGN). -->
+      <p>My research interests include:
+      <ul class="interest-list">
+        <li><strong>AGN feeding and feedback:</strong> Exploring the interplay between AGN activity, star formation, the multi-phase interstellar medium, and the large-scale environment</li>
+        <li><strong>Quasar evolution:</strong> Investigating evolutionary connections between different quasar populations</li>
+        <li><strong>AGN variability:</strong> Studying variability as a probe of accretion physics; identifying shut-downs, binaries, and new AGN</li>
+      </ul>
+      </p>
+
+      <p> To address these questions, I have led observing programs with state-of-the-art facilities such as JWST and ALMA. </p>
+      <p> I am also involved in the JWST Early Release Science program <a href="https://q3d.github.io/">Q3D</a>, the <a href="https://rubinobservatory.org/for-scientists/science-collaborations/agn-sc">LSST AGN Science Collaboration</a>, 
+        and the <a href="https://wwwstaff.ari.uni-heidelberg.de/dwylezalek/mascot.html">MASCOT</a> survey. I was further a developer for the 
+        <a href="https://q3dfit.readthedocs.io/">q3dfit</a> software package led by D. Rupke, a public spectral analysis and PSF decomposition tool.</p>
+
+      <!--
+      <p>I am a member of the <a href="https://wwwstaff.ari.uni-heidelberg.de/dwylezalek/mascot.html">MASCOT</a> survey, the MaNGA-ARO Survey of CO Targets, an ESO Public Spectroscopic Survey conducted at the Arizona Radio Observatory (ARO). MASCOT is collecting CO-based molecular gas measurements for nearby galaxies with available optical-IFU data. The first data release is <a href="https://wwwstaff.ari.uni-heidelberg.de/dwylezalek/mascot.html#Data">out</a>, and <a href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.510.3119W/abstract">here</a> you can find the release paper.</p>
+      <p>I am also involved in the JWST Early Release Science program <a href="https://q3d.github.io/">Q3D</a>. Q3D is targeting three luminous quasars with powerful outflows at intermediate redshifts. <a href="https://www.esa.int/Science_Exploration/Space_Science/Webb/Webb_uncovers_dense_cosmic_knot_in_the_early_Universe">Here</a> you can find the press release accompanying our first results, presenting the complex environment of a $z=3$ quasar, and potentially one of the densest knots at that time. Our team is also developing the <a href="https://q3dfit.readthedocs.io/en/latest/">q3dfit</a> software package, a public spectral analysis and PSF decomposition tool, for which I am one of the developers of the MIR pipeline.</p>
+      <p>My PhD thesis focused on dissecting galaxies into their different mass components (stellar populations, gas phases, dark matter), and weighing each of them.</p>
+      -->
+
+      <p>Please find a list of publications, projects and talks under <a href="#research">Research</a> and <a href="#talks">Talks</a> below.</p>
+    </section>
+
+    <!-- ================= -->
+    <!--     Research      -->
+    <!-- ================= -->
+    <section id="research">
+      <h1>Research</h1>
+
+      <!--
+        HOW TO ADD A PAPER
+        Copy one <article class="paper"> block. Add class "paper--flip" to put the
+        figure on the right. Every figure with class "zoomable" opens enlarged on click.
+        Inline maths works with $...$ (MathJax).
+      -->
+
+      <!--==============================-->
+      <!-- B26 The Step protocluster    -->
+      <!--==============================-->
+      <article class="paper paper--wide" id="bertemes26">
+        <h2 class="paper__title">A cosmic collision in the making: JWST/NIRISS reveals a merging and maturing protocluster core at $z \sim 3$ around a red quasar</h2>
+        <p class="paper__ref"><a href="https://scixplorer.org/abs/2026A%26A...714A.239B/abstract">Bertemes et al. (2026), A&amp;A, 714, A239</a></p>
+        <div class="paper__body">
+          <figure class="paper__figure">
+            <img class="zoomable" src="images/B26_Step_3D.png" alt="3D view of the Step protocluster: member galaxies plotted by position on the sky and velocity offset, forming a step-like pattern" loading="lazy" width="1607" height="860">
+            <figcaption>3D visualisation of the protocluster’s structure. The quasar is marked by a star symbol, and the colour scale reflects the RA (centred on the quasar) as a visual aid. The axes denote the spatial offset with regard to the quasar in kiloparsecs in the north–south <span class="nowrap">($\Delta$Dec)</span> and east–west <span class="nowrap">($\Delta$RA)</span> directions, as well as the line-of-sight velocity shift. The system may consist of two merging substructures, one in the north (at large negative velocity offsets) and one in the south (at smaller or positive velocity offsets), leading to the step-like structure sketched by the dashed line.</figcaption>
+          </figure>
+          <div class="paper__abstract">
+            <p>We report the discovery of ‘the Step’, a dense protocluster at $z = 3$ revealed by JWST/NIRISS Wide-Field Slitless Spectroscopy (WFSS) of the field around the luminous quasar and starburst SDSS J165202.64+172852.3. The protocluster contains at least 18 member galaxies and exhibits signs of two substructures in the 3D position-velocity space – notably a distinctive step-like distribution, from which the nickname is derived. We propose that the Step may be undergoing a merger of two halos, which could also explain the unusually large velocity span (700–850 km/s) between galaxies along the densest line of sight. This sightline contains four (seven) galaxies within projected distances of 20 (70) kpc from the quasar. Within a $320 \times 230$ kpc$^2$ region, we find ten galaxies (including the quasar), consistent with a remarkably dense protocluster core. We derive a galaxy overdensity of a factor of $>100$ in this core and $>15$ in the full field (1 Mpc$^2$), making it one of the densest structures known at this redshift, and a very massive halo of $13.1 < \log M_\mathrm{halo}/M_\odot < 13.8$, which suggests the structure could potentially evolve into a massive, Coma-like cluster at $z = 0$. Compared to the field, the star-forming galaxies in the Step appear to show slightly elevated levels of star formation activity. Yet, we find two quiescent galaxies $(\log M_\star/M_\odot \sim 10.2,\ 10.4 \pm 0.8)$ with strong continuum breaks and no evidence of ongoing star formation. Compared to other protoclusters at $z = 3$, the Step structure exhibits broadly similar or slightly suppressed star-forming activity for its halo mass. We also identify two new active galactic nucleus (AGN) candidates based on optical line ratios and find tentative evidence of an enhanced AGN fraction (10–20%) with respect to the field. The protocluster constitutes one of an emerging number of maturing structures at $2 \leqslant z \leqslant 4$ that host both star-forming and quenched galaxies. This redshift regime may thus be a key transitional epoch for cluster studies, where overdensities transition from being the most active sites of star formation in the early Universe towards shaping the massive passive ellipticals seen in the cores of today’s clusters.</p>
+          </div>
+        </div>
+      </article>
+
+      <!--==============================-->
+      <!-- B25 Q3D virial BH masses     -->
+      <!--==============================-->
+      <article class="paper paper--wide paper--flip" id="bertemes25">
+        <h2 class="paper__title">JWST ERS Program Q3D: The pitfalls of virial black hole mass constraints shown for a $z \sim 3$ quasar with an ultramassive host</h2>
+        <p class="paper__ref"><a href="https://scixplorer.org/abs/2025A%26A...693A.176B/abstract">Bertemes et al. (2025), A&amp;A, 693, A176</a></p>
+        <div class="paper__body">
+          <figure class="paper__figure">
+            <img class="zoomable" src="images/B25_BHmass_spread.png" alt="Virial black hole mass estimates for J1652 from Paschen beta, H alpha, H beta and Mg II under different assumptions, spanning about one dex" loading="lazy" width="1800" height="781">
+            <figcaption>Spread in virial BH mass estimates for J1652 recovered from the kinematics of different broad lines (Pa$\beta$: red, H$\alpha$: black, H$\beta$: grey, Mg&nbsp;II: blue) under varying assumptions. In the left panel, all virial BH masses are rescaled to a common virial factor $f = 1$, while in the right panel the original $f$ values from the calibrations are applied ($f = 4.31$ for Pa$\beta$, $f = 0.75$ for the Balmer lines and $f = 1$ for Mg&nbsp;II). For each line, we show the mass recovered using the total line profile (circles) versus the broadest component only (diamonds), and observed fluxes (open symbols) versus dust-corrected ones (filled symbols). The error bars reflect the uncertainties quoted in the virial mass prescriptions, and visibly do not cover the range of BH masses obtained with our different assumptions. The dashed vertical line indicates the earlier H$\beta$-based constraint by Perrotta et al. (2019); the solid line and shading show the median and $\pm 1$ standard deviation of all our estimates.</figcaption>
+          </figure>
+          <div class="paper__abstract">
+            <p>We present observations with the Mid-InfraRed Instrument (MIRI) and Near-InfraRed Spectrograph (NIRSpec) on board the James Webb Space Telescope (JWST), targeting the extremely red quasar J165202.64+172852.3 at $z = 2.948$ (dubbed J1652). As one of the most luminous quasars known to date, it drives powerful outflows and hosts a clumpy starburst, in the midst of several interacting companions. We estimated the black hole (BH) mass of the system based on the broad H$\alpha$ and H$\beta$ lines, as well as the broad Pa$\beta$ emission in the infrared and Mg&nbsp;II in the ultraviolet. We recovered a very broad range of mass estimates, with individual constraints ranging between $\log M_\mathrm{BH} \sim 9$ and 10.2, which is extended further if we impose a uniform broad line region geometry at all wavelengths. The large spread may be caused by several factors: uncertainties on measurements (insufficient sensitivity to detect the broadest component of the faint Paschen $\beta$ line, spectral blending, ambiguities in the broad or narrow component distinction, etc.), lack of virial equilibrium, and uncertainties on the luminosity-inferred size of the broad line region (BLR). The exotic nature of our target (luminous, starburst, powerful outflows, high accretion rate, and dusty centre) is another likely contribution to the large uncertainties. We broadly constrained the stellar mass of J1652 by fitting the spectral energy distribution, which suggests that the host is extremely massive, at $\sim 10^{12.1} M_\odot$, with a 1.1 dex uncertainty at $>1$ dex above the characteristic mass of the Schechter fit to the $z = 3$ stellar mass function. Notably, J1652’s central BH might be interpreted as being either over-massive or in line with the BH mass–stellar mass relation, depending on the choice of assumptions. The recovered Eddington ratio varies accordingly, but it exceeds 10% in any case. We set our results into context by providing an extensive overview and discussion of recent literature results and their associated assumptions. Our findings provide an important demonstration of the uncertainties inherent in the virial BH mass estimates of individual objects, which are of particular relevance in the JWST era, given the increasing number of studies on rapidly accreting quasars at high redshift.</p>
+          </div>
+        </div>
+      </article>
+
+      <!--==============================-->
+      <!-- B23 MASCOT                   -->
+      <!--==============================-->
+      <article class="paper paper--wide" id="bertemes23">
+        <h2 class="paper__title">MASCOT: Molecular gas depletion times and metallicity gradients – evidence for feedback in quenching active galaxies</h2>
+        <p class="paper__ref"><a href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.518.5500B/abstract">Bertemes et al. (2023), MNRAS, 518, 5500</a></p>
+        <div class="paper__body">
+          <figure class="paper__figure">
+            <img class="zoomable" src="images/MASCOT_B22_plots_web.jpg" data-full="images/MASCOT_B22_plots.png" alt="Metallicity gradient and depletion time plotted against [O III] W80 for MASCOT galaxies" loading="lazy" width="1800" height="742">
+            <figcaption><em>Left panel</em>: Gas-phase metallicity gradients $\nabla Z$ plotted against the mean [O&nbsp;III] $W_{80} (< R_e)$ parameter (averaged over all spaxels out to $1 \ R_e$). We find a strong correlation between $\nabla Z$ and average [O&nbsp;III] $W_{80}$ in Seyfert AGN (black datapoints) and LINERs/Composites (purple dots). We suggest that this relation emerges via weak chemically-enriched outflows. The targets plotted in grey are excluded from the fit due to exhibiting too many spaxels in which we deem the recovered $W_{80}$ values to be unreliable ($S/N < 10$, ‘DONOTUSE’ flag, or negative flux). Only targets with $>10$% of reliable spaxels are included in the fit. The best linear fit is shown as a black solid line, while the red lines show fits recovered when perturbing the datapoints within their uncertainties. The r-value, p-value and coefficients of the best fit are further annotated in the top of the panel. <em>Right panel</em>: There is also a strong correlation between [O&nbsp;III] $W_{80} (< R_e)$ and depletion times $t_\mathrm{dep}$, such that the AGN-like galaxies with the strongest [O&nbsp;III] line broadening are the least efficient at forming stars out of the available molecular gas.</figcaption>
+          </figure>
+          <div class="paper__abstract">
+            <p>We present results from the first public data release of the MaNGA-ARO Survey of CO Targets (MASCOT), focussing our study on galaxies whose star-formation rates and stellar masses place them below the ridge of the star-forming Main Sequence. In optically-selected type 2 AGN/LINERs/Composites, we find an empirical relation between gas-phase metallicity gradients $\nabla Z$ and global molecular gas depletion times $t_\mathrm{dep} = M_\mathrm{H_2}/{\rm SFR}$ with “more quenched” systems showing flatter/positive gradients. Our results are based on the O3N2 metallicity diagnostic (applied to star-forming regions within a given galaxy) which was recently suggested to also be robust against emission by diffuse ionised gas (DIG) and low-ionisation nuclear emission regions (LINERs). We conduct a systematic investigation into possible drivers of the observed $\nabla Z - t_\mathrm{dep}$ relation (outflows, gas accretion, in-situ star formation, mergers, and morphology). We find a strong relation between $\nabla Z$ or $t_\mathrm{dep}$ and centralised outflow strength traced by the [O&nbsp;III] velocity broadening. We also find signatures of suppressed star-formation in the outskirts in AGN-like galaxies with long depletion times and an enhancement of metals in the outer regions. We find no evidence of inflows impacting the metallicity gradients, and none of our results are found to be significantly affected by merger activity or morphology. We thus conclude that the observed $\nabla Z - t_\mathrm{dep}$ relation may stem from a combination of metal redistribution via weak feedback, and a connection to in-situ star formation via a resolved mass-metallicity-SFR relation.</p>
+          </div>
+        </div>
+      </article>
+
+      <!--==============================-->
+      <!-- B18                          -->
+      <!--==============================-->
+      <article class="paper paper--flip" id="bertemes18">
+        <h2 class="paper__title">Cross-calibration of CO- versus dust-based gas masses and assessment of the dynamical mass budget in Herschel-SDSS Stripe82 galaxies</h2>
+        <p class="paper__ref"><a href="https://ui.adsabs.harvard.edu/abs/2018MNRAS.478.1442B/abstract">Bertemes et al. (2018), MNRAS, 478, 1442</a></p>
+        <div class="paper__body">
+          <figure class="paper__figure">
+            <img class="zoomable" src="images/Mgas_dust_vs_CO_B13G12.png" alt="Dust-based versus CO-based molecular gas masses" loading="lazy" width="1200" height="900">
+            <figcaption>Comparison between dust-based gas masses and CO-based gas masses. Cold gas masses from the two methods correlate strongly, albeit with a modest offset towards higher values for the dust-based inference. The 1-to-1 line (black solid) and the median offset (black dashed) are shown for reference.</figcaption>
+          </figure>
+          <div class="paper__abstract">
+            <p>We present a cross-calibration of CO- and dust-based molecular gas masses at $z \leqslant 0.2$. Our results are based on an IRAM survey collecting CO(1-0) measurements of 78 massive ($\log M_{*} > 10$) galaxies with known gas-phase metallicities, and with IR photometric coverage from WISE (22&nbsp;$\mu{\rm m}$) and Herschel SPIRE ($250$, $350$, $500$&nbsp;$\mu{\rm m}$).</p>
+            <p>We find a tight relation ($\sim 0.17$ dex scatter) between the gas masses inferred from CO and dust continuum emission, with a minor systematic offset of $0.05$ dex. The two methods can be brought into agreement by applying a metallicity-dependent adjustment factor ($\sim 0.13$ dex scatter). We illustrate that the observed offset is consistent with a scenario in which dust traces not only molecular gas, but also part of the ${\rm H}\,{\rm \small I}$ reservoir, residing in the ${\rm H_2}$-dominated region of the galaxy. Observations of the CO(2-1) to CO(1-0) line ratio for two thirds of the sample indicate a narrow range in excitation properties, with a median ratio of luminosities $\left\langle R_{21} \right\rangle \sim 0.64$. Finally, we find dynamical mass constraints from spectral line profile fitting to agree well with the anticipated mass budget enclosed within an effective radius, once all mass components (stars, gas and dark matter) are accounted for.</p>
+          </div>
+        </div>
+      </article>
+
+      <!--==============================-->
+      <!-- B16                          -->
+      <!--==============================-->
+      <article class="paper" id="bertemes16">
+        <h2 class="paper__title">Testing the completeness of the SDSS colour selection for ultramassive, slowly spinning black holes</h2>
+        <p class="paper__ref"><a href="https://ui.adsabs.harvard.edu/abs/2016MNRAS.463.4041B/abstract">Bertemes et al. (2016), MNRAS, 463, 4041</a></p>
+        <div class="paper__body">
+          <figure class="paper__figure">
+            <img class="zoomable" src="images/fcol_percentage_plot_lower_z_2.png" alt="Percentage of colour-selected quasar candidates per bin of black hole mass and spin" loading="lazy" width="1200" height="900">
+            <figcaption>Percentage of <em>observable</em> sources (i.e., within the flux limits) that are selected as possible quasar candidates in each bin of $\left(M_{BH},a_{\star}\right)$. Hatched bins indicate that all of the objects lie outside SDSS’s flux limits. We stress that the number of observable objects varies between adjacent bins, even if they result in identical percentages of colour-selected objects.</figcaption>
+          </figure>
+          <div class="paper__abstract">
+            <p>We investigate the sensitivity of the colour-based quasar selection algorithm of the Sloan Digital Sky Survey to several key physical parameters of supermassive black holes (SMBHs), focusing on BH spin ($a_{\star}$) at the high BH-mass regime ($M_{BH} \geq 10^{9} M_{\odot}$). We use a large grid of model spectral energy distributions, assuming geometrically-thin, optically-thick accretion discs, and spanning a wide range of five physical parameters: BH mass $M_{BH}$, BH spin $a_{\star}$, Eddington ratio $L/L_{Edd}$, redshift $z$, and inclination angle $inc$.</p>
+            <p>Based on the expected fluxes in the SDSS imaging ugriz bands, we find that $\sim 99.8$% of our models with $M_{BH} \leq 10^{9.5} M_{\odot}$ are selected as quasar candidates and thus would have been targeted for spectroscopic follow-up. However, in the extremely high-mass regime, $\geq 10^{10} M_{\odot}$, we identify a bias against slowly/retrograde spinning SMBHs. The fraction of SEDs that would have been selected as quasar candidates drops below $\sim 50$% for $a_{\star} < 0$ across $0.5 < z < 2$. For particularly massive BHs, with $M_{BH} \sim 3 \cdot 10^{10} M_{\odot}$, this rate drops below $\sim 20$%, and can be yet lower for specific redshifts. We further find that the chances of identifying any hypothetical sources with $M_{BH} = 10^{11} M_{\odot}$ by colour selection would be extremely low at the level of $\sim 3$%.</p>
+            <p>Our findings, along with several recent theoretical arguments and empirical findings, demonstrate that the current understanding of the SMBH population at the high-$M_{BH}$, and particularly the low- or retrograde-spinning regime, is highly incomplete.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================= -->
+    <!--      Talks        -->
+    <!-- ================= -->
+    <section id="talks">
+      <h1>Talks &amp; workshops <span class="h-note">(selection)</span></h1>
+      <ul class="talk-list">
+        <li>
+          <ul class="talk-group">
+            <li><cite>Zooming in on luminous quasars with JWST: Early Science Highlights and Data Analysis Tools from the Q3D program</cite></li>
+            <li><cite>Q3D: A JWST view of the impact of 3 powerful quasars on their hosts</cite></li>
+            <li><cite>The star formation histories of MaNGA galaxies scattered around the Main Sequence – according to distinct fitting philosophies</cite></li>
+          </ul>
+          <span class="talk-venue">EAS, Krakow, July 2023</span>
+        </li>
+        <li>
+          <cite>The decline of star formation: Exploring molecular gas, outflows and the early history of star formation</cite>
+          <span class="talk-venue">IPARCOS seminar (Universidad Complutense de Madrid), February 2023 · <a href="https://www.youtube.com/watch?v=9OFJmB91zM8&amp;list=PLmj_c1kSk76kVpvxrDn49jjoTzCzewT-x&amp;index=1">Video</a></span>
+        </li>
+        <li>
+          <cite>A hands-on session with q3dfit, a powerful new PSF deconvolution and spectral analysis package</cite>
+          <span class="talk-venue">Ringberg, Germany, October 2022</span>
+        </li>
+        <li>
+          <cite>The decline of star formation in AGN-like galaxies: Linking molecular gas, outflows &amp; metallicity gradients</cite>
+          <span class="talk-venue">Reykjavik, Iceland, September 2022</span>
+        </li>
+        <li>
+          <cite>The decline of star formation in AGN-like galaxies: Linking molecular gas, outflows &amp; metallicity gradients</cite>
+          <span class="talk-venue">EAS, Valencia, June 2022</span>
+        </li>
+        <li>
+          <cite>The decline of star formation: Exploring molecular gas, outflows and the early history of star formation</cite>
+          <span class="talk-venue">UK talk tour: ICG Portsmouth, University of Bath, Cardiff University, University of Southampton, University College London, KICC Cambridge, June 2022</span>
+        </li>
+        <li>
+          <cite>The MIR fitting capabilities of q3dfit, a PSF deconvolution and spectral analysis tool in the wake of JWST</cite>
+          <span class="talk-venue">Online (STScI, US), March 2022</span>
+        </li>
+        <li>
+          <cite>MASCOT: The link between molecular gas and radially resolved galaxy properties in SDSS-IV MaNGA</cite>
+          <span class="talk-venue">Online (Copenhagen, Denmark), September 2021</span>
+        </li>
+        <li>
+          <cite>MASCOT: The link between molecular gas and radially resolved galaxy properties in SDSS-IV MaNGA AGN</cite>
+          <span class="talk-venue">Online NAM (Bath, UK), July 2021</span>
+        </li>
+        <li>
+          <cite>Scatter in the star-forming main sequence: A remnant of long-term variations in stellar mass growth?</cite>
+          <span class="talk-venue">Extragalactic Spectroscopic Surveys: Past, Present and Future of Galaxy Evolution, Santiago, Chile, November 2019 (cancelled due to COVID-19)</span>
+        </li>
+        <li>
+          <cite>CO- vs dust-based gas masses and assessment of the dynamical mass budget in Stripe82</cite>
+          <span class="talk-venue">Birth, life and fate of massive galaxies and their central beating heart, Favignana Island (IT), September 2018</span>
+        </li>
+        <li>
+          <cite>CO- vs dust-based gas masses and assessment of the dynamical mass budget in Stripe82</cite>
+          <span class="talk-venue">Synergy between low and high redshift galaxy evolution studies in the era of JWST and EUCLID, Noordwijk (NL), July 2018</span>
+        </li>
+        <li>
+          <cite>Cross-calibrating CO- and dust-based gas masses and their dependence on environment</cite>
+          <span class="talk-venue">Galaxy Evolution across time, Paris (FR), 12–16 June 2017</span>
+        </li>
+        <li>
+          <cite>Are we missing ultramassive, slowly spinning Black Holes in the SDSS colour selection?</cite>
+          <span class="talk-venue">High Energy Astrophysics Seminar, Harvard-Smithsonian Center for Astrophysics, Cambridge (US), 7 September 2016 · <a href="https://www.youtube.com/watch?v=7q_wv61ou1E">Video</a></span>
+        </li>
+      </ul>
+      <p>I’m always happy to travel around and talk more! If you’re interested in what I’m doing, please feel free to <a href="#contact">message me</a>. For a more complete list of talks, please see my <a href="#cv">CV</a> below.</p>
+    </section>
+
+    <!-- ================= -->
+    <!--     Outreach      -->
+    <!-- ================= -->
+    <section id="outreach">
+      <h1>Outreach <span class="h-note">(selection)</span></h1>
+      <p>Aside from doing research, I enjoy engaging in outreach. Please find a selection of outreach activities here; for a more complete summary, please refer to my CV.</p>
+
+      <h2>Current outreach</h2>
+      <div class="outreach-item">
+        <p>At Heidelberg University, I am participating in the annual <a href="https://www.girls-day.de/">Girls’ Day</a>, where I co-organise the 
+          workshop “Schwarze Löcher im Universum” open to 5th &amp; 6th grade girls in Germany. Together with Dr Dominika Wylezalek, we craft a 
+          model of an actively accreting supermassive black hole while learning more about these fascinating objects in our Universe.
+          <br><br>
+        I also regularly give public outreach talks in the region around Heidelberg. 
+        If you are interested in me giving a talk at your school, university, or public event, please feel free to <a href="#contact">contact me</a>! 
+        (For German speakers: as an example, you can find my recent talk for the German online series 'Astro & Co.' <a href="https://www.youtube.com/watch?v=uR203KI1Rj8&t=40s">here</a>.)
+        </p>
+          <img class="zoomable" src="images/AGN_Bastel_Schematik_cut.png" alt="Craft template for a paper model of an accreting supermassive black hole" loading="lazy" width="996" height="870">
+      </div>
+
+      <h2>Past outreach</h2>
+      <p>During my time in Bath (roughly 2016–2019), I was part of one of the University of Bath’s outreach teams, led by Dr Ventsislav Valev. The main focus was organising <a href="http://people.bath.ac.uk/vkv23/English/EducationalOutreach.htm">science workshops</a> on light for primary school children, to help inspire the next generation of scientists. The team gratefully acknowledges funding from the Royal Society and the STFC, as well as support on equipment by Thorlabs and Zeiss.</p>
+    </section>
+
+    <!-- ================= -->
+    <!--        CV         -->
+    <!-- ================= -->
+    <section id="cv">
+      <h1>CV</h1>
+      <p>For an up-to-date CV, please feel free to contact me. You can also find an older version here: <a href="images/CV_CBertemes_2025.pdf" target="_blank" rel="noopener">View or download CV (PDF)</a></p>
+    </section>
+
+    <!-- ================= -->
+    <!--      Contact      -->
+    <!-- ================= -->
+    <section id="contact">
+      <h1>Contact</h1>
+      <div class="contact">
+        <ul class="contact__list">
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <a href="mailto:c.bertemes@uni-heidelberg.de">c.bertemes[at]uni-heidelberg.de</a>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <a href="https://x.com/carobertemes">@carobertemes</a>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <address>
+              Caroline Bertemes<br>
+              Zentrum für Astronomie der Universität Heidelberg<br>
+              Astronomisches Rechen-Institut<br>
+              Mönchhofstr. 12–14<br>
+              69120 Heidelberg<br>
+              Germany
+            </address>
+          </li>
+        </ul>
+        <img class="contact__logo" src="images/ZAH_Logo_600.png" alt="Zentrum für Astronomie der Universität Heidelberg" width="300" height="197" loading="lazy">
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© Caroline Bertemes</p>
+    </footer>
+  </main>
+
+  <!-- One lightbox shared by every .zoomable image -->
+  <dialog class="lightbox" aria-label="Enlarged figure">
+    <button class="lightbox__close" type="button" aria-label="Close">&times;</button>
+    <img class="lightbox__img" src="" alt="">
+    <p class="lightbox__caption"></p>
+  </dialog>
+</body>
 </html>
-
-

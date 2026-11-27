@@ -1,507 +1,295 @@
-/* ================ */
-/*    Body          */
-/* ================ */
-body 
-{
-/*	font-family: 'Open Sans', serif;*/
-	font-family: 'Arial';
-  /*font-family: 'Microsoft Sans Serif';*/
-	padding-top: 54px;
-	padding-left: 200px;
-  padding-right: 30px;
-	/*color: #868e96;*/ 
-  /*color: #515A5A;*/ 
-  color:black;
-	position:relative;
-  font-size: 165%;
-  text-align: justify;
-  text-justify: inter-word;
+/* =========================================================
+   Caroline Bertemes – personal page
+   Plain CSS, no framework. Colours and type are defined once
+   as variables below.
+   ========================================================= */
 
-	/*background: #D5D8DC; /*Light grey*/
+:root {
+  --sky:        #1A5276;   /* sidebar blue (original site colour) */
+  --sky-deep:   #123A54;   /* active nav item */
+  --sky-text:   #D3DEE6;   /* text on the sidebar */
+  --sky-muted:  #93AABB;   /* secondary text on the sidebar */
+  --ink:        #1D252C;   /* body text */
+  --heading:    #515A5A;   /* headings (original site colour) */
+  --muted:      #5E6A73;   /* captions, venues */
+  --link:       #1C6698;
+  --rule:       #D6DCE0;
+  --paper:      #FFFFFF;
 
+  --font-head: "Avenir Next Condensed", "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+
+  --sidebar-w: 220px;
+  --measure: 72ch;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Avenir Next Condensed';
-  color: #515A5A;
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* ===================== */
-/*  Def. properties for: */
-/*    Avatar image       */
-/* ===================== */
-.img-avatar {
-	border-radius: 50%;
-	max-width: 150px;
-	max-height: 150px;
-	/*padding-left: 30px;*/
-	/*padding: 0.5rem;*/
-	padding-left: 5px;
-	padding-right: 0px;
-	margin-right: auto !important;
-  display: block;
-  margin-left: auto;
-  margin-right: auto
-}
-.image-avatar{
-  padding-left: 0px;
-  display: block;
-  margin-left: auto;
-  margin-right: auto
-  }
+img { max-width: 100%; height: auto; }
 
-/* ===================== */
-/*  Def. properties for: */
-/*    Figures cut from   */
-/*    papers             */
-/* ===================== */
+a { color: var(--link); text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 
-.img-paperfig{
-  max-width: 600px;
-  max-height: 600px;
-  /*padding: 10px 10px 10px 10px;*/
-}
-.pull-right{
-  padding: 10px 10px 10px 50px;
-}
-.pull-left{
-  padding: 10px 50px 10px 10px;
-  width: 500px;
-}
-.pull-leftB{
-  padding: 10px 50px 5px 0px;
-  width: 650px;
-}
-
-
-
-/*hr {
-    height: 3px;
-    color: black;
-}*/
-/* ===================== */
-/*  Def. properties for: */
-/*   The sidebar menu    */
-/* ===================== */
-
-
-
-
-
-.navbar-default {
-  background-color:teal;
-  background-image: none;
-  background-repeat: no-repeat;
- }
-
-
-
-.navbar {
-    height: 100%; /*Full-height: remove this if you want "auto" height */
-    width: 180px; /* Set the width of the sidebar */
-    position: fixed; /* Fixed Sidebar (stay in place on scroll) */
-    z-index: 1; /* Stay on top */
-    top: 0; /* Stay at the top */
-    left: 0;
-    color: #1A1A1A; /* Blue */
-    background-color: #1A5276; /* Blue */
-    background-image: none;
-	  background-repeat: no-repeat;
-
-    overflow-x: hidden; /* Disable horizontal scroll */
-    padding-top: 20px;
-}
-/*---------------------------------------------------------------*/
-
-/* ======================= */
-/*   Navigation menu links */
-/* ======================= */
-
-.navbar-inverse a {
-    /*padding: 6px 8px 6px 16px;*/
-    width:180px;
-    text-decoration: none;
-    font-size: 25px;
-    background-color: #1A5276;  /* Blue */
-    color: #999;
-    /*text-shadow: 0.5px 0.5px black; */
-
-    font-family: 'Avenir Next Condensed';
-    text-align: center;
-    
-    display: block;
-}
-
-
-.navbar-header{
-  font-family: 'Arial';
-  color: black;
-  text-align: center;
-}
-
-.nav li{
-    float:left;
-}
-
-
-hr {
-  border: 0;
-  clear:both;
-  display:block;
-  width: 96%;               
-  background-color:#BDC3C7  ;
-  height: 2px;
-}
-
-/* Style page content */
-.main {
-    margin-left: 160px; /* Same as the width of the sidebar */
-    padding: 0px 0px;
-}
-/* On smaller screens, where width is less than ...px, change the style of the sidebar (less padding and a smaller font size) */
-@media screen and (max-width: 1050px) {
-    .pull-left, .pull-right{
-    width:  350px;
-    }
-    body 
-    {
-      font-size: 140%;
-    }
-}
-@media screen and (max-width: 950px) {
-    .pull-left, .pull-right{
-    width:  280px;
-    }
-    .navbar {
-      height: 100%; /*Full-height: remove this if you want "auto" height */
-      width: 155px; /* Set the width of the sidebar */
-    }
-    .navbar-inverse a {
-      /*padding: 6px 8px 6px 16px;*/
-      width:155px;
-    }
-}
-
-@media screen and (max-width: 768px) { /* 850px) {*/
-/*    .navbar {max-width: 50px;} */
-    .navbar-default {
-    /*  max-width: 50px;*/
-      max-height:50px;
-      display: block;
-      float: none!important;
-      margin: 7.5px -15px;
-    }
-    .navCollapse{
-      max-height:50px;
-    }
-
-    .navbar {
-      height: auto;  /*Full-height: remove this if you want "auto" height */
-      width: auto; /*100%;*/
-      padding-top: 0px;
-    }
-    .navbar-inverse a {
-      /*padding: 6px 8px 6px 16px;*/
-      width:100%;
-      font-size: 130%;
-      text-align: left;
-      padding-right: 10px;
-    }
-
-    .navbar-toggle.navbar-left {
-      float: left;
-      margin-left: 10px;
-      width: 20px;
-    }
-    .navbar-header{
-      width: 20px;
-      padding-left: 65px;
-    }
-    .icon-bar{
-      float: center;
-      width: 100px;
-    }
-
-    /*.navbar-inverse {max-width: 70px;}*/
-/*    .navbar-collapse.collapse { display: none!important; } */
-    .navbar-header {
-        float: none;
-    }
-    .navbar-toggle {
-        display: block;
-    }
-/*    .navbar-collapse {
-        display: block;
-        border-top: 1px solid transparent;
-        box-shadow: inset 0 1px 0 rgba(255,255,255,0.1);
-    }*/
-    .navbar-nav { 
-        display: block;
-        float: none!important;
-        margin: 7.5px -15px;
-    }
-    .navbar-nav>li {
-        float: none;
-    }
-    .navbar-nav>li>a {
-        padding-top: 10px;
-        padding-bottom: 10px;
-    }
-    .nav {
-    font-size: .95em;
-    }
-
-    /* change hamburger button border color */
-    .navbar-inverse .navbar-toggle.collapsed {
-      border-color: #1A5276; /* gray;*/
-    }
-    .navbar-inverse .navbar-toggle{
-      border-color: #1A5276; /* gray;*/
-    }
-
-    /* Decrease size of paper figs and padding */
-    .pull-left, .pull-right{
-    /*width: 250px;*/
-    width: 100%;
-    }
-    .UoB-logo{
-      width: 50%;
-    }
-    body{
-      padding-left: 10%; /* 80px; */
-      padding-right: 10%; /*20px;*/
-      font-size: vw; /*120%;*/
-    }
-    h1, h2  {
-      font-family: 'Avenir Next Condensed';
-      color: #515A5A;
-      font-size: 150%; 
-    }
-    h3, h4, h5, h6  {
-      font-family: 'Avenir Next Condensed';
-      color: #515A5A;
-      font-size: 130%; 
-    }
-    .flex-container{
-      flex-direction: column;
-    }
-
-    h1, h2  {
-      font-family: 'Avenir Next Condensed';
-      color: #515A5A;
-      font-size: 150%; 
-    }
-    h3, h4, h5, h6  {
-      font-family: 'Avenir Next Condensed';
-      color: #515A5A;
-      font-size: 130%; 
-    }
-} 
-/*---------------------------------------------------------------*/
-
-/* Other stuff */
-.insert-space{
-  padding-bottom: 3px
-}
-
-.flex-container {
-  display: flex;
-}
-
-.flex-container-column {
-  display: flex;
-  flex-direction: column;
-}
-
-.fig-caption-leftpull{
-  font-size: 14px;
-  color: black;
-  padding-left: 15px;
-  padding-right: 55px;
-}
-.fig-caption-rightpull{
-  font-size: 14px;
-  color: black;
-  padding-right: 15px;
-  padding-left: 55px;
-}
-
-
-
-.CB-logo {
-  font-family: 'Avenir Next Condensed';
-  /*font-family: 'Microsoft Sans Serif';*/
-  /*font-family: 'Tahoma';*/
+h1, h2, h3 {
+  font-family: var(--font-head);
+  color: var(--heading);
   font-weight: 500;
-  color: #999;
-  font-size: 29px;
+  line-height: 1.2;
+}
+h1 { font-size: 2.4rem; margin: 0 0 1.25rem; }
+h2 { font-size: 1.6rem; margin: 2rem 0 0.75rem; }
+.h-note { font-size: 0.6em; color: var(--muted); }
+
+.skip-link {
+  position: absolute; left: -999px; top: 0;
+  background: var(--sky); color: #fff; padding: 0.5rem 1rem; z-index: 100;
+}
+.skip-link:focus { left: 0; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* ===================== */
+/*   Sidebar             */
+/* ===================== */
+.sidebar {
+  position: fixed; inset: 0 auto 0 0;
+  width: var(--sidebar-w);
+  background: var(--sky);
+  color: var(--sky-text);
+  display: flex; flex-direction: column;
+  padding: 2rem 0 1rem;
+  overflow-y: auto;
+  z-index: 10;
+}
+.sidebar__id { text-align: center; padding: 0 1rem; }
+
+.avatar {
+  width: 120px; height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block; margin: 0 auto 1rem;
+  border: 3px solid rgba(255, 255, 255, 0.15);
+}
+
+/* The name mark: real small caps, as in the original "C AROLINE / B ERTEMES" */
+.name-mark {
+  font-family: var(--font-head);
+  font-variant: small-caps;
+  font-size: 1.9rem;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.75rem;
+}
+.name-mark a { color: #fff; text-decoration: none; }
+
+.affiliation {
+  font-family: var(--font-head);
+  font-size: 0.95rem;
+  line-height: 1.35;
+  color: var(--sky-muted);
+  margin: 0 0 1.5rem;
+}
+
+.site-nav ul { list-style: none; margin: 0; padding: 0; }
+.site-nav a {
+  display: block;
+  padding: 0.45rem 1rem;
+  font-family: var(--font-head);
+  font-size: 1.4rem;
   text-align: center;
-  padding-top: 0px;
-  /*text-shadow: 1.5px 1px #34495E;*/
-  /*color: white;*/
-  text-shadow: 1px 1px #283747; /*, -1px -1px #283747;*/
+  color: var(--sky-text);
+  text-decoration: none;
+  border-left: 4px solid transparent;
+}
+.site-nav a:hover { color: #fff; background: rgba(255, 255, 255, 0.06); }
+.site-nav a.is-active {
+  color: #fff;
+  background: var(--sky-deep);
+  border-left-color: var(--sky-text);
 }
 
-br {
-  line-height: 50%;
+.nav-toggle { display: none; }
+
+/* ===================== */
+/*   Main column         */
+/* ===================== */
+main {
+  margin-left: var(--sidebar-w);
+  padding: 2.5rem clamp(1.25rem, 4vw, 4rem) 2rem;
+  max-width: calc(var(--sidebar-w) + 1250px);
 }
 
-.p-logo {
-  /*padding: 0px 8px 6px 16px;*/
-  font-family: 'Avenir Next Condensed';
-  color: #999; /*#7F8C8D; #999;*/
-  color: #808B96; /*silver;  #527EA1;*/
-  /*text-shadow: 2px 2px 15px #5499C7, 0.5px 0.5px black;*/
-  /*text-shadow:0.3px 0.3px black;*/
-  color: black;
-  text-align: center;
-  font-size: 15px;
-  padding-bottom: 12px;
+section { padding: 1rem 0 2.5rem; border-bottom: 2px solid var(--rule); margin-bottom: 2rem; }
+section:last-of-type { border-bottom: 0; }
+/*section > p { max-width: var(--measure); }*/
+section > p, section > ul { max-width: var(--measure); }
+
+.interest-list { margin: 0 0 1.25rem; padding-left: 1.4rem; }
+
+/* ===================== */
+/*   Research papers     */
+/* ===================== */
+.paper { padding: 0.5rem 0 2.25rem; }
+.paper + .paper { border-top: 1px solid var(--rule); padding-top: 2.25rem; }
+
+.paper__title { margin: 0 0 0.35rem; font-size: 1.55rem; max-width: 60ch; }
+.paper__ref {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0 0 1.25rem;
 }
 
-.paper-link{
-  font-family: 'Avenir Next Condensed';
-  color: #515A5A;
-  font-weight: 650;
+.paper__body {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+.paper--flip .paper__body { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+.paper--flip .paper__figure { order: 2; }
+.paper--wide .paper__body { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+.paper--wide.paper--flip .paper__body { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+
+.paper__figure { margin: 0; }
+.paper__figure figcaption {
+  font-family: var(--font-head);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--muted);
+  margin-top: 0.6rem;
+}
+.paper__abstract p { margin: 0 0 1rem; }
+.nowrap { white-space: nowrap; }
+
+.zoomable { cursor: zoom-in; display: block; border-radius: 3px; }
+
+/* ===================== */
+/*   Talks               */
+/* ===================== */
+.talk-list { list-style: none; padding: 0; margin: 0 0 1.5rem; max-width: var(--measure); }
+.talk-list > li { padding: 0.7rem 0 0.7rem 1rem; border-left: 3px solid var(--rule); margin-bottom: 0.4rem; }
+.talk-list cite { display: block; font-style: italic; }
+.talk-group { list-style: none; padding: 0; margin: 0; }
+.talk-group li::before { content: "◦ "; color: var(--muted); }
+.talk-group cite { display: inline; }
+.talk-venue { display: block; font-family: var(--font-head); color: var(--muted); font-size: 1rem; margin-top: 0.15rem; }
+
+/* ===================== */
+/*   Outreach            */
+/* ===================== */
+.outreach-item {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
+  gap: 2.5rem;
+  align-items: start;
+  max-width: 1100px;
+}
+.outreach-item p { margin-top: 0; }
+
+/* ===================== */
+/*   Contact             */
+/* ===================== */
+.contact { display: flex; flex-wrap: wrap; gap: 2rem 4rem; align-items: flex-start; }
+.contact__list { list-style: none; padding: 0; margin: 0; }
+.contact__list li { display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 1rem; }
+.contact address { font-style: normal; }
+.icon { width: 22px; height: 22px; flex: none; margin-top: 0.2rem; color: var(--muted); }
+.contact__logo { width: 300px; }
+
+.site-footer { color: var(--muted); font-family: var(--font-head); font-size: 0.95rem; }
+
+/* ===================== */
+/*   Lightbox            */
+/* ===================== */
+.lightbox {
+  border: 0; padding: 3rem 1rem 1rem;
+  background: rgba(0, 0, 0, 0.92);
+  max-width: 100vw; max-height: 100vh;
+  width: 100%; height: 100%;
+  margin: 0;
+}
+.lightbox::backdrop { background: rgba(0, 0, 0, 0.9); }
+.lightbox[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.lightbox__img { max-width: min(1400px, 95vw); max-height: 75vh; background: #fff; }
+.lightbox__caption {
+  color: #ddd; font-family: var(--font-head); font-size: 1rem;
+  max-width: min(1000px, 95vw); max-height: 15vh; overflow-y: auto; margin-top: 0.75rem; text-align: center;
+}
+.lightbox__close {
+  position: absolute; top: 0.5rem; right: 1.25rem;
+  background: none; border: 0; color: #eee;
+  font-size: 2.75rem; line-height: 1; cursor: pointer;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lightbox[open] .lightbox__img { animation: zoom-in 0.25s ease-out; }
+  @keyframes zoom-in { from { transform: scale(0.92); opacity: 0; } to { transform: none; opacity: 1; } }
 }
 
-
-.warning{
-  color: red;
+/* ===================== */
+/*   Smaller screens     */
+/* ===================== */
+@media (max-width: 1050px) {
+  .paper__body, .paper--wide .paper__body, .paper--flip .paper__body, .paper--wide.paper--flip .paper__body, .outreach-item { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .paper--flip .paper__figure { order: 0; }
+  .paper__figure { max-width: 640px; }
+  .paper--wide .paper__figure { max-width: 900px; }
+  .outreach-item img { max-width: 420px; }
 }
 
-/* Style the Image Used to Trigger the Modal */
-#myImg {
-    border-radius: 5px;
-    cursor: pointer;
-    transition: 0.3s;
-}
+@media (max-width: 768px) {
+  body { font-size: 1.05rem; }
+  h1 { font-size: 2rem; }
 
-#myImg:hover {opacity: 0.7; cursor: pointer;}
-#myImg2:hover {opacity: 0.7; cursor: pointer;}
+  /* Sidebar becomes a top bar with a menu button */
+  .sidebar {
+    position: sticky; inset: auto; top: 0;
+    width: 100%;
+    flex-direction: row; flex-wrap: wrap; align-items: center;
+    padding: 0.5rem 1rem;
+  }
+  .sidebar__id { display: flex; align-items: center; gap: 0.75rem; padding: 0; text-align: left; }
+  .avatar { width: 42px; height: 42px; margin: 0; border-width: 2px; }
+  .name-mark { font-size: 1.35rem; margin: 0; }
+  .name-mark br { display: none; }
+  .affiliation { display: none; }
 
-/* The Modal (background) */
-.modal {
-    display: none; /* Hidden by default */
-    position: fixed; /* Stay in place */
-    z-index: 1; /* Sit on top */
-    padding-top: 100px; /* Location of the box */
-    left: 0;
-    top: 0;
-    width: 100%; /* Full width */
-    height: 100%; /* Full height */
-    overflow: auto; /* Enable scroll if needed */
-    background-color: rgb(0,0,0); /* Fallback color */
-    background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
-}
+  .nav-toggle {
+    display: block; margin-left: auto;
+    width: 44px; height: 44px;
+    background: none; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 4px;
+    cursor: pointer; position: relative;
+  }
+  .nav-toggle__bars,
+  .nav-toggle__bars::before,
+  .nav-toggle__bars::after {
+    position: absolute; left: 11px; width: 20px; height: 2px; background: #fff; content: "";
+  }
+  .nav-toggle__bars { top: 21px; }
+  .nav-toggle__bars::before { top: -6px; left: 0; }
+  .nav-toggle__bars::after { top: 6px; left: 0; }
 
-/* Modal Content (Image) */
-.modal-content {
-    margin: auto;
-    display: block;
-    width: 80%;
-    max-width: 700px;
-}
+  .site-nav { display: none; width: 100%; padding: 0.5rem 0; }
+  .site-nav.is-open { display: block; }
+  .site-nav a { text-align: left; font-size: 1.2rem; }
 
-/* Caption of Modal Image (Image Text) - Same Width as the Image */
-#caption {
-    margin: auto;
-    display: block;
-    width: 80%;
-    max-width: 700px;
-    text-align: center;
-    color: #ccc;
-    padding: 10px 0;
-    height: 150px;
-}
-
-/* Add Animation - Zoom in the Modal */
-.modal-content, #caption { 
-    animation-name: zoom;
-    animation-duration: 0.6s;
-}
-
-@keyframes zoom {
-    from {transform:scale(0)} 
-    to {transform:scale(1)}
-}
-
-/* The Close Button */
-.close {
-    position: absolute;
-    top: 15px;
-    right: 35px;
-    color: #f1f1f1;
-    font-size: 40px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.close:hover,
-
-.close2:focus {
-    color: #bbb;
-    text-decoration: none;
-    cursor: pointer;
-}
-/* The Close Button */
-.close2 {
-    position: absolute;
-    top: 15px;
-    right: 35px;
-    color: #f1f1f1;
-    font-size: 40px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.close2:hover,
-.close2:focus {
-    color: #bbb;
-    text-decoration: none;
-    cursor: pointer;
-}
-
-/* 100% Image Width on Smaller Screens */
-/*@media only screen and (max-width: 700px){
-    .modal-content {
-        width: 100%;
-    }
-}*/
-
-
-/*
-.collapse {
-  height: auto;
-  width: auto;
-}
-
-.collapse.height {
-  position: relative;
-  height: 0;
-  overflow: hidden;
-  -webkit-transition: height 0.35s ease;
-  -moz-transition: height 0.35s ease;
-  -o-transition: height 0.35s ease;
-  transition: height 0.35s ease;
-}
-
-.collapse.width {
-  position: relative;
-  width: 0;
-  overflow: hidden;
-  -webkit-transition: width 0.35s ease;
-  -moz-transition: width 0.35s ease;
-  -o-transition: width 0.35s ease;
-  transition: width 0.35s ease;
-}
-
-.collapse.in.width {
-  width: auto;
-}
-
-.collapse.in.height {
-  height: auto;
-}
-*/
+  main { margin-left: 0; padding-top: 1.5rem; }
+  html { scroll-padding-top: 4.5rem; }
 }
